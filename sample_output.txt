@@ -1,0 +1,12 @@
+
+DIGITAL COMMUNICATION SYSTEM SIMULATOR
+-------------------------------------
+Modulation       : BPSK
+Channel          : AWGN
+SNR              : 20 dB
+Transmitted Bits : 10110010
+Received Bits    : 10110010
+Total Bits       : 8
+Bit Errors       : 0
+Bit Error Rate   : 0.000000
+-------------------------------------
