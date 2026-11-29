@@ -54,7 +54,6 @@ Digital-Communication-System-Simulator/
 │
 ├── README.md
 ├── Makefile
-├── .gitignore
 └── LICENSE
 
 ## Working Principle
